@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T06:39:42+09:00",
+  "generated_at": "2026-12-12T20:46:37+09:00",
   "timezone": "Asia/Seoul",
   "alerts": [
     {
@@ -19,7 +19,26 @@
         "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
         "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
       ],
-      "collected_at": "2026-12-12T06:39:42+09:00"
+      "collected_at": "2026-12-12T20:46:37+09:00"
+    },
+    {
+      "id": "9b7737b86e3c0425",
+      "title": "상토 전문기업 농경, 올해 ‘상복’ 터졌다 - 농업인신문",
+      "source": "농업인신문",
+      "region": "전국",
+      "category": "상토",
+      "published_at": "2026-12-11",
+      "startDate": "2026-12-11",
+      "endDate": "",
+      "deadline": "",
+      "method": "원문 확인 필요",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5tWm9UUVZYbFJpWENzaHQ2OFNqLXNHQ1JoZEVCSXpQWndjMk1ocXluSHp0OVd5b0RNMmt6SnM5RXQtX3F0cW1Jb3VhY3c2VVBUQXVwdXR6OHMwY2RkY3lPTzY3UEd3X1VWWG5ibnRB?oc=5",
+      "summary": [
+        "상토 관련 정보가 감지되었습니다.",
+        "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
+        "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
+      ],
+      "collected_at": "2026-12-12T20:46:35+09:00"
     },
     {
       "id": "f185be921aa84f97",
@@ -57,26 +76,7 @@
         "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
         "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
       ],
-      "collected_at": "2026-12-12T06:39:42+09:00"
-    },
-    {
-      "id": "6c3402a027e9551a",
-      "title": "추미애 경기도지사, 종자주권 확보와 스마트농업 지원 강조 - https://www.timess.co.kr/",
-      "source": "https://www.timess.co.kr/",
-      "region": "전국",
-      "category": "종자",
-      "published_at": "2026-12-09",
-      "startDate": "2026-12-09",
-      "endDate": "",
-      "deadline": "",
-      "method": "원문 확인 필요",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1tWkJYV0RUdVRLODdna1Y4RV9SUUMtYmNxOEFvNzYyZmdiVFktUnBwSF82ZWFLeGJvc0ZOV00yak5PX19vSUFoRDU0QzNuQmN6ZjdlWlJ6bDFJcWdCUUhzMW93?oc=5",
-      "summary": [
-        "종자 관련 정보가 감지되었습니다.",
-        "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
-        "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
-      ],
-      "collected_at": "2026-12-12T06:39:41+09:00"
+      "collected_at": "2026-12-12T20:46:37+09:00"
     },
     {
       "id": "c23d98a10b7c38e8",
@@ -90,6 +90,44 @@
       "deadline": "",
       "method": "원문 확인 필요",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBEYnduaDlpNmExZW1pX1VFOFVHRFdURUEwb1hrYXRQV1MyZWxvUTB5X0FPNTlKemktSG5mQXRuYVRvcnI4TEZrcThleWNBc2c0bXFUMw?oc=5",
+      "summary": [
+        "종자 관련 정보가 감지되었습니다.",
+        "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
+        "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
+      ],
+      "collected_at": "2026-12-12T20:46:36+09:00"
+    },
+    {
+      "id": "51f65b96b1dddce8",
+      "title": "추미애 경기도지사, 종자주권 확보와 스마트농업 지원 강조 - timess.co.kr",
+      "source": "timess.co.kr",
+      "region": "전국",
+      "category": "종자",
+      "published_at": "2026-12-09",
+      "startDate": "2026-12-09",
+      "endDate": "",
+      "deadline": "",
+      "method": "원문 확인 필요",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1tWkJYV0RUdVRLODdna1Y4RV9SUUMtYmNxOEFvNzYyZmdiVFktUnBwSF82ZWFLeGJvc0ZOV00yak5PX19vSUFoRDU0QzNuQmN6ZjdlWlJ6bDFJcWdCUUhzMW93?oc=5",
+      "summary": [
+        "종자 관련 정보가 감지되었습니다.",
+        "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
+        "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
+      ],
+      "collected_at": "2026-12-12T20:46:36+09:00"
+    },
+    {
+      "id": "6c3402a027e9551a",
+      "title": "추미애 경기도지사, 종자주권 확보와 스마트농업 지원 강조 - https://www.timess.co.kr/",
+      "source": "https://www.timess.co.kr/",
+      "region": "전국",
+      "category": "종자",
+      "published_at": "2026-12-09",
+      "startDate": "2026-12-09",
+      "endDate": "",
+      "deadline": "",
+      "method": "원문 확인 필요",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1tWkJYV0RUdVRLODdna1Y4RV9SUUMtYmNxOEFvNzYyZmdiVFktUnBwSF82ZWFLeGJvc0ZOV00yak5PX19vSUFoRDU0QzNuQmN6ZjdlWlJ6bDFJcWdCUUhzMW93?oc=5",
       "summary": [
         "종자 관련 정보가 감지되었습니다.",
         "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
@@ -136,25 +174,6 @@
       "collected_at": "2026-12-09T15:33:37+09:00"
     },
     {
-      "id": "7b6e6c6418c63440",
-      "title": "강진군, 전 읍면 '농업e지' 원스톱 농정서비스 - 전남인뉴스",
-      "source": "전남인뉴스",
-      "region": "전남",
-      "category": "농업e지",
-      "published_at": "2026-12-08",
-      "startDate": "2026-12-08",
-      "endDate": "",
-      "deadline": "",
-      "method": "원문 확인 필요",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA4RmZGQ0dwbnhzVkNOMnc4d21SX1RBeFdzcVhVLWlpbkhqYUtMQmM0SEJHS1pQaEZGUTFlQ21TLWtjUXZyZWQyZHNfUVNKRzFzaGdVYW8yV1NDTlFTbEVSc2xlR3RsX0UzdFE?oc=5",
-      "summary": [
-        "농업e지 관련 정보가 감지되었습니다.",
-        "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
-        "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
-      ],
-      "collected_at": "2026-12-12T06:39:42+09:00"
-    },
-    {
       "id": "80797f17770ed3e4",
       "title": "강진군, 전 읍면에 농업e지 키오스크 설치…원스톱 농정서비스 제공 - 웹이코노미",
       "source": "웹이코노미",
@@ -166,6 +185,63 @@
       "deadline": "",
       "method": "원문 확인 필요",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8yN0dxVUJKckRMX2dtMHdITk45bFgtRjd0TDF5dWFUd2hsZlFkZHFzLVRTeGphcmNJOEItemxrY0dLWGpMaVJ6QnJkMkJJeGo2aXlYR25xRUszRkNfOHNhYnJxaW81dE5ZVEpGRUpGSkNQdw?oc=5",
+      "summary": [
+        "농업e지 관련 정보가 감지되었습니다.",
+        "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
+        "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
+      ],
+      "collected_at": "2026-12-12T20:46:37+09:00"
+    },
+    {
+      "id": "a5280d9ceb1a8b7e",
+      "title": "강진군, 전 읍면 '농업e지' 원스톱 농정서비스 - 뉴스핌",
+      "source": "뉴스핌",
+      "region": "전국",
+      "category": "농업e지",
+      "published_at": "2026-12-08",
+      "startDate": "2026-12-08",
+      "endDate": "",
+      "deadline": "",
+      "method": "원문 확인 필요",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA5X3NEYmdzWjB0akt3X3I3NnRRbklrRTFEdDlTZVE0TUFQSUdZNE5qY2JKel9rbm56dkRCZ2g1bjR0c3ZSOHpvMmlOYXQ4ZXN3TEZxdHZJZ25nY3JJ?oc=5",
+      "summary": [
+        "농업e지 관련 정보가 감지되었습니다.",
+        "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
+        "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
+      ],
+      "collected_at": "2026-12-12T20:46:37+09:00"
+    },
+    {
+      "id": "453c6e59f5e63992",
+      "title": "강진군, 전 읍면 농업e지 키오스크 설치 원스톱 농정서비스 - 산경일보",
+      "source": "산경일보",
+      "region": "전국",
+      "category": "농업e지",
+      "published_at": "2026-12-08",
+      "startDate": "2026-12-08",
+      "endDate": "",
+      "deadline": "",
+      "method": "원문 확인 필요",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBZUi01SWUzLVlnOENjMFhweDQ2cUhpYWhDaWhtX05PNk9fUG53bjJNVnhRcUNSYklzQ2RQNmFtWFFGbm05UkVnY25TdjlxU3hFenh4WXN5UTBZZTVGX05zMEp3LWc1SEdDb01yN043azU?oc=5",
+      "summary": [
+        "농업e지 관련 정보가 감지되었습니다.",
+        "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
+        "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
+      ],
+      "collected_at": "2026-12-12T20:46:37+09:00"
+    },
+    {
+      "id": "7b6e6c6418c63440",
+      "title": "강진군, 전 읍면 '농업e지' 원스톱 농정서비스 - 전남인뉴스",
+      "source": "전남인뉴스",
+      "region": "전남",
+      "category": "농업e지",
+      "published_at": "2026-12-08",
+      "startDate": "2026-12-08",
+      "endDate": "",
+      "deadline": "",
+      "method": "원문 확인 필요",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA4RmZGQ0dwbnhzVkNOMnc4d21SX1RBeFdzcVhVLWlpbkhqYUtMQmM0SEJHS1pQaEZGUTFlQ21TLWtjUXZyZWQyZHNfUVNKRzFzaGdVYW8yV1NDTlFTbEVSc2xlR3RsX0UzdFE?oc=5",
       "summary": [
         "농업e지 관련 정보가 감지되었습니다.",
         "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
@@ -288,25 +364,6 @@
       "collected_at": "2026-12-09T01:09:53+09:00"
     },
     {
-      "id": "a5280d9ceb1a8b7e",
-      "title": "강진군, 전 읍면 '농업e지' 원스톱 농정서비스 - 뉴스핌",
-      "source": "뉴스핌",
-      "region": "전국",
-      "category": "농업e지",
-      "published_at": "2026-12-08",
-      "startDate": "2026-12-08",
-      "endDate": "",
-      "deadline": "",
-      "method": "원문 확인 필요",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA5X3NEYmdzWjB0akt3X3I3NnRRbklrRTFEdDlTZVE0TUFQSUdZNE5qY2JKel9rbm56dkRCZ2g1bjR0c3ZSOHpvMmlOYXQ4ZXN3TEZxdHZJZ25nY3JJ?oc=5",
-      "summary": [
-        "농업e지 관련 정보가 감지되었습니다.",
-        "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
-        "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
-      ],
-      "collected_at": "2026-12-08T16:30:49+09:00"
-    },
-    {
       "id": "1a8c3189b0495569",
       "title": "농업 행정, 농업e지 대리인 등록 한 번이면 끝! - 전체 | 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
       "source": "대한민국 정책브리핑",
@@ -323,7 +380,7 @@
         "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
         "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
       ],
-      "collected_at": "2026-12-12T06:39:42+09:00"
+      "collected_at": "2026-12-12T20:46:37+09:00"
     },
     {
       "id": "9b0d209088a70bad",
@@ -342,7 +399,7 @@
         "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
         "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
       ],
-      "collected_at": "2026-12-12T06:39:42+09:00"
+      "collected_at": "2026-12-12T20:46:37+09:00"
     },
     {
       "id": "c6fb9a5fe4f9d4c8",
@@ -399,7 +456,7 @@
         "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
         "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
       ],
-      "collected_at": "2026-12-12T06:39:42+09:00"
+      "collected_at": "2026-12-12T20:46:37+09:00"
     },
     {
       "id": "d4a7d0c2e7fc9255",
@@ -418,7 +475,7 @@
         "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
         "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
       ],
-      "collected_at": "2026-12-12T06:39:42+09:00"
+      "collected_at": "2026-12-12T20:46:37+09:00"
     },
     {
       "id": "1dc7bd78ba5b6a11",
@@ -570,7 +627,7 @@
         "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
         "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
       ],
-      "collected_at": "2026-12-12T06:39:41+09:00"
+      "collected_at": "2026-12-12T20:46:36+09:00"
     },
     {
       "id": "3ac7e8dc72caf828",
@@ -589,7 +646,7 @@
         "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
         "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
       ],
-      "collected_at": "2026-12-12T06:39:41+09:00"
+      "collected_at": "2026-12-12T20:46:36+09:00"
     },
     {
       "id": "16ef586c5683c036",
@@ -646,7 +703,7 @@
         "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
         "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
       ],
-      "collected_at": "2026-12-12T06:39:42+09:00"
+      "collected_at": "2026-12-12T20:46:37+09:00"
     },
     {
       "id": "ec4c208ab2d0d238",
@@ -665,7 +722,7 @@
         "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
         "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
       ],
-      "collected_at": "2026-12-12T06:39:42+09:00"
+      "collected_at": "2026-12-12T20:46:37+09:00"
     },
     {
       "id": "1d551980d2e9897e",
@@ -684,7 +741,7 @@
         "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
         "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
       ],
-      "collected_at": "2026-12-12T06:39:41+09:00"
+      "collected_at": "2026-12-12T20:46:36+09:00"
     },
     {
       "id": "e173d16aa459571b",
@@ -798,7 +855,7 @@
         "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
         "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
       ],
-      "collected_at": "2026-12-12T06:39:41+09:00"
+      "collected_at": "2026-12-12T20:46:36+09:00"
     },
     {
       "id": "dbf1b51bba5e76dd",
@@ -836,7 +893,7 @@
         "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
         "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
       ],
-      "collected_at": "2026-12-12T06:39:41+09:00"
+      "collected_at": "2026-12-12T20:46:36+09:00"
     },
     {
       "id": "9b6dbe1410d1c9dd",
@@ -855,7 +912,7 @@
         "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
         "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
       ],
-      "collected_at": "2026-12-12T06:39:41+09:00"
+      "collected_at": "2026-12-12T20:46:36+09:00"
     },
     {
       "id": "9d91bc159f898170",
@@ -893,7 +950,7 @@
         "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
         "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
       ],
-      "collected_at": "2026-12-12T06:39:41+09:00"
+      "collected_at": "2026-12-12T20:46:36+09:00"
     },
     {
       "id": "a14f0e1e31c1e67f",
@@ -931,7 +988,7 @@
         "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
         "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
       ],
-      "collected_at": "2026-12-12T06:39:42+09:00"
+      "collected_at": "2026-12-12T20:46:37+09:00"
     },
     {
       "id": "615a1bfc37fdcb25",
@@ -950,7 +1007,7 @@
         "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
         "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
       ],
-      "collected_at": "2026-12-10T19:16:14+09:00"
+      "collected_at": "2026-12-12T20:46:37+09:00"
     },
     {
       "id": "1f8cdf77bf97434c",
@@ -1235,7 +1292,7 @@
         "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
         "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
       ],
-      "collected_at": "2026-12-12T06:39:41+09:00"
+      "collected_at": "2026-12-12T20:46:35+09:00"
     },
     {
       "id": "c44b76b6d3b4a572",
@@ -1273,7 +1330,7 @@
         "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
         "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
       ],
-      "collected_at": "2026-12-12T06:39:42+09:00"
+      "collected_at": "2026-12-12T20:46:37+09:00"
     },
     {
       "id": "5d2474d54bc5c262",
@@ -1520,7 +1577,7 @@
         "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
         "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
       ],
-      "collected_at": "2026-12-12T06:39:42+09:00"
+      "collected_at": "2026-12-12T20:46:37+09:00"
     },
     {
       "id": "a0081165c85e5a8e",
@@ -1615,7 +1672,7 @@
         "지역과 품목 관련성이 있는지 확인이 필요합니다.",
         "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
       ],
-      "collected_at": "2026-12-12T06:39:41+09:00"
+      "collected_at": "2026-12-12T20:46:36+09:00"
     },
     {
       "id": "7afbb4026cf72a9b",
@@ -1653,7 +1710,7 @@
         "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
         "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
       ],
-      "collected_at": "2026-12-12T06:39:41+09:00"
+      "collected_at": "2026-12-12T20:46:36+09:00"
     },
     {
       "id": "3b39b8c1903315fa",
@@ -1805,7 +1862,7 @@
         "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
         "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
       ],
-      "collected_at": "2026-12-12T06:39:40+09:00"
+      "collected_at": "2026-12-12T20:46:35+09:00"
     },
     {
       "id": "ad6ddb19856dbb70",
@@ -1995,7 +2052,7 @@
         "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
         "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
       ],
-      "collected_at": "2026-12-12T06:39:41+09:00"
+      "collected_at": "2026-12-12T20:46:36+09:00"
     },
     {
       "id": "c925c7e0df504371",
@@ -2033,7 +2090,7 @@
         "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
         "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
       ],
-      "collected_at": "2026-12-12T06:39:41+09:00"
+      "collected_at": "2026-12-12T20:46:35+09:00"
     },
     {
       "id": "24662a5ff34d0a96",
@@ -2356,7 +2413,7 @@
         "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
         "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
       ],
-      "collected_at": "2026-12-12T06:39:41+09:00"
+      "collected_at": "2026-12-12T20:46:36+09:00"
     },
     {
       "id": "a059a149b3cea3ea",
@@ -2432,7 +2489,7 @@
         "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
         "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
       ],
-      "collected_at": "2026-12-12T06:39:41+09:00"
+      "collected_at": "2026-12-12T20:46:36+09:00"
     },
     {
       "id": "8c1a5759c9a4fe01",
@@ -2622,7 +2679,7 @@
         "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
         "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
       ],
-      "collected_at": "2026-12-12T06:39:41+09:00"
+      "collected_at": "2026-12-12T20:46:36+09:00"
     },
     {
       "id": "384885bd57e824f9",
@@ -2641,7 +2698,7 @@
         "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
         "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
       ],
-      "collected_at": "2026-12-12T06:39:41+09:00"
+      "collected_at": "2026-12-12T20:46:36+09:00"
     },
     {
       "id": "fe32c2c630c56d95",
@@ -2698,7 +2755,7 @@
         "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
         "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
       ],
-      "collected_at": "2026-12-12T06:39:41+09:00"
+      "collected_at": "2026-12-12T20:46:36+09:00"
     },
     {
       "id": "4380b088cd61f29e",
@@ -3040,7 +3097,7 @@
         "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
         "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
       ],
-      "collected_at": "2026-12-12T06:39:41+09:00"
+      "collected_at": "2026-12-12T20:46:36+09:00"
     },
     {
       "id": "e468ca83cd25af81",
@@ -3078,7 +3135,7 @@
         "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
         "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
       ],
-      "collected_at": "2026-12-12T06:39:41+09:00"
+      "collected_at": "2026-12-12T20:46:36+09:00"
     },
     {
       "id": "eab5ed20fdeca900",
@@ -3230,7 +3287,7 @@
         "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
         "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
       ],
-      "collected_at": "2026-12-12T06:39:41+09:00"
+      "collected_at": "2026-12-12T20:46:36+09:00"
     },
     {
       "id": "203bbcc4bfd0ba93",
@@ -3325,7 +3382,7 @@
         "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
         "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
       ],
-      "collected_at": "2026-12-12T06:39:41+09:00"
+      "collected_at": "2026-12-12T20:46:36+09:00"
     },
     {
       "id": "d66119df0e6a951a",
@@ -3458,7 +3515,7 @@
         "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
         "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
       ],
-      "collected_at": "2026-12-12T06:39:41+09:00"
+      "collected_at": "2026-12-12T20:46:36+09:00"
     },
     {
       "id": "d82b03910dc77976",
@@ -3477,7 +3534,7 @@
         "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
         "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
       ],
-      "collected_at": "2026-12-12T06:39:41+09:00"
+      "collected_at": "2026-12-12T20:46:36+09:00"
     },
     {
       "id": "67b117d6c4518ee2",
@@ -3496,7 +3553,7 @@
         "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
         "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
       ],
-      "collected_at": "2026-12-12T06:39:41+09:00"
+      "collected_at": "2026-12-12T20:46:36+09:00"
     },
     {
       "id": "8c6817b5ff504d9e",
@@ -3744,63 +3801,6 @@
         "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
       ],
       "collected_at": "2026-09-29T20:01:35+09:00"
-    },
-    {
-      "id": "64860a3fbcee9eec",
-      "title": "“신소득작물 육성”에 힘써…쪽파 종자 공급 - nongmin.com",
-      "source": "nongmin.com",
-      "region": "전국",
-      "category": "종자",
-      "published_at": "2026-06-29",
-      "startDate": "2026-06-29",
-      "endDate": "",
-      "deadline": "",
-      "method": "원문 확인 필요",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BSTlRbmJCOVdLcUZGa0NqdlNENHVVRUxvSVpqY0JYMWRvUWtZZVByMk95enlGcHJ2SnFqQ0tzUThXU04wU0ZNZFFidkVKZXBZN0hSYndSeUg3UQ?oc=5",
-      "summary": [
-        "종자 관련 정보가 감지되었습니다.",
-        "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
-        "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
-      ],
-      "collected_at": "2026-08-20T07:31:30+09:00"
-    },
-    {
-      "id": "7513e8d0b9bd90ea",
-      "title": "(사)한국작물보호협회, ‘2026 작물보호제(농약) 지침서’ 발간 - 전업농신문",
-      "source": "전업농신문",
-      "region": "전국",
-      "category": "농약",
-      "published_at": "2026-06-29",
-      "startDate": "2026-06-29",
-      "endDate": "",
-      "deadline": "",
-      "method": "원문 확인 필요",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Fb3lNWVVPU2JVanAtUlFZYkZMQi1FVVVDMzFKNWdJajRGdV9oTk5nZEZORDdIUXNwb0pnb3UtbGsyUkFYbXo5OG5pQXVDWjdkeFJsYkJGYUNHaVhqdVV2VmNIWkg2cFdvT3RCeA?oc=5",
-      "summary": [
-        "농약 관련 정보가 감지되었습니다.",
-        "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
-        "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
-      ],
-      "collected_at": "2026-07-03T16:58:35+09:00"
-    },
-    {
-      "id": "70ed6678550d42e4",
-      "title": "제천 백운농협, 신소득작물 육성 사업으로 쪽파 종자 공급 - 농민신문",
-      "source": "농민신문",
-      "region": "전국",
-      "category": "종자",
-      "published_at": "2026-06-26",
-      "startDate": "2026-06-26",
-      "endDate": "",
-      "deadline": "",
-      "method": "원문 확인 필요",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1HYkxGb2VhUmE3NGhOSTZoRjhmUVYxQzJpQWpHSWVrQWp5ZUQtM004bFJWNmVaQlU3UmZkN0lwdk1IemNWRDh0b05BdmJrSzZxejk5WjFoVXFZZw?oc=5",
-      "summary": [
-        "종자 관련 정보가 감지되었습니다.",
-        "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
-        "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
-      ],
-      "collected_at": "2026-12-12T06:39:41+09:00"
     }
   ]
 }
