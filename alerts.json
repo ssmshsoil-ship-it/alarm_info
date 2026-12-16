@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T18:44:49+09:00",
+  "generated_at": "2026-12-17T00:44:54+09:00",
   "timezone": "Asia/Seoul",
   "alerts": [
     {
@@ -19,7 +19,7 @@
         "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
         "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
       ],
-      "collected_at": "2026-12-16T18:44:49+09:00"
+      "collected_at": "2026-12-17T00:44:53+09:00"
     },
     {
       "id": "ea8c0a638e672569",
@@ -38,7 +38,7 @@
         "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
         "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
       ],
-      "collected_at": "2026-12-16T18:44:48+09:00"
+      "collected_at": "2026-12-17T00:44:53+09:00"
     },
     {
       "id": "787c2adb30ecdceb",
@@ -57,26 +57,7 @@
         "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
         "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
       ],
-      "collected_at": "2026-12-16T18:44:48+09:00"
-    },
-    {
-      "id": "f8836c1fd59a2d78",
-      "title": "보조금·증명서 원스톱 행정… “농업e지, AI 더해 편해져요” - 아시아투데이",
-      "source": "아시아투데이",
-      "region": "전국",
-      "category": "농업e지",
-      "published_at": "2026-12-16",
-      "startDate": "2026-12-16",
-      "endDate": "",
-      "deadline": "",
-      "method": "원문 확인 필요",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NU0tvQWRHNmVlekpOM0FYN09Rdk5XeGJ4MFJycVRnN1dRMnNlSnIwcDBWYy1DbVBtTG1ITUJFVXozNHFKeHVvR0lXM29icnE5eU5UQkFqMFVHcllTSml6OHJVV1dxR0VOVkhpNA?oc=5",
-      "summary": [
-        "농업e지 관련 정보가 감지되었습니다.",
-        "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
-        "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
-      ],
-      "collected_at": "2026-12-16T18:44:48+09:00"
+      "collected_at": "2026-12-17T00:44:53+09:00"
     },
     {
       "id": "b8bf7ef06bfdfe84",
@@ -90,6 +71,63 @@
       "deadline": "",
       "method": "원문 확인 필요",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBBR3RjOGYwSFdQU1VUTmowN3Nld2pPQUtTdTZoNXlveW5McnV6NGo2X1hldU0wSW1XTElyMWFCMnVmcnlCZHQzR2U5NGtydEhUVzNn?oc=5",
+      "summary": [
+        "농업e지 관련 정보가 감지되었습니다.",
+        "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
+        "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
+      ],
+      "collected_at": "2026-12-17T00:44:53+09:00"
+    },
+    {
+      "id": "b7b7d40e81b2f9c3",
+      "title": "보조금·증명서 원스톱 행정… “농업e지, AI 더해 편해져요” - 아시아투데이",
+      "source": "아시아투데이",
+      "region": "전국",
+      "category": "농업e지",
+      "published_at": "2026-12-16",
+      "startDate": "2026-12-16",
+      "endDate": "",
+      "deadline": "",
+      "method": "원문 확인 필요",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5qMWMzSHhPY3dXaUpQclFXb3lKZTFnaXlPZTB3QlJhd3J1dENQelBIekZhSWRsT3lqbTZybVpybkJWdFR4Ql9xRHgxcHZjeU9KUE1oS0N4b0VDaVRfbThJSnFyRnpaLVE3SHBwYkR3?oc=5",
+      "summary": [
+        "농업e지 관련 정보가 감지되었습니다.",
+        "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
+        "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
+      ],
+      "collected_at": "2026-12-17T00:44:53+09:00"
+    },
+    {
+      "id": "b7543c09f700c4ce",
+      "title": "농지 임대차 계약과 경영체 변경을 한곳에서…‘농업e지’ 현장 사례 공유 - 한국영농신문",
+      "source": "한국영농신문",
+      "region": "전국",
+      "category": "농업e지",
+      "published_at": "2026-12-16",
+      "startDate": "2026-12-16",
+      "endDate": "",
+      "deadline": "",
+      "method": "원문 확인 필요",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9adzFZTWFIcDNpTmtJYmxDbGppWTVGTl8yaUNwa3dsRXY3ZzZTODF6aHdWWWlrS3d5SEVzRmYtVTdJdnpLTmpyeldwVWpPcU5rN0VzdTBCSHZZY1RBV3BGVHIzRDNQVGFlSWRRMmtn?oc=5",
+      "summary": [
+        "농업e지 관련 정보가 감지되었습니다.",
+        "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
+        "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
+      ],
+      "collected_at": "2026-12-17T00:44:53+09:00"
+    },
+    {
+      "id": "f8836c1fd59a2d78",
+      "title": "보조금·증명서 원스톱 행정… “농업e지, AI 더해 편해져요” - 아시아투데이",
+      "source": "아시아투데이",
+      "region": "전국",
+      "category": "농업e지",
+      "published_at": "2026-12-16",
+      "startDate": "2026-12-16",
+      "endDate": "",
+      "deadline": "",
+      "method": "원문 확인 필요",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NU0tvQWRHNmVlekpOM0FYN09Rdk5XeGJ4MFJycVRnN1dRMnNlSnIwcDBWYy1DbVBtTG1ITUJFVXozNHFKeHVvR0lXM29icnE5eU5UQkFqMFVHcllTSml6OHJVV1dxR0VOVkhpNA?oc=5",
       "summary": [
         "농업e지 관련 정보가 감지되었습니다.",
         "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
@@ -114,7 +152,7 @@
         "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
         "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
       ],
-      "collected_at": "2026-12-16T18:44:48+09:00"
+      "collected_at": "2026-12-17T00:44:53+09:00"
     },
     {
       "id": "5c1dc869c6463dea",
@@ -133,7 +171,7 @@
         "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
         "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
       ],
-      "collected_at": "2026-12-16T18:44:48+09:00"
+      "collected_at": "2026-12-17T00:44:53+09:00"
     },
     {
       "id": "d87f55c393cac2d4",
@@ -152,7 +190,7 @@
         "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
         "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
       ],
-      "collected_at": "2026-12-16T18:44:48+09:00"
+      "collected_at": "2026-12-17T00:44:53+09:00"
     },
     {
       "id": "9b7737b86e3c0425",
@@ -209,7 +247,7 @@
         "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
         "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
       ],
-      "collected_at": "2026-12-16T18:44:49+09:00"
+      "collected_at": "2026-12-17T00:44:54+09:00"
     },
     {
       "id": "51f65b96b1dddce8",
@@ -228,7 +266,7 @@
         "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
         "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
       ],
-      "collected_at": "2026-12-16T18:44:48+09:00"
+      "collected_at": "2026-12-17T00:44:53+09:00"
     },
     {
       "id": "c23d98a10b7c38e8",
@@ -307,25 +345,6 @@
       "collected_at": "2026-12-09T15:33:37+09:00"
     },
     {
-      "id": "80797f17770ed3e4",
-      "title": "강진군, 전 읍면에 농업e지 키오스크 설치…원스톱 농정서비스 제공 - 웹이코노미",
-      "source": "웹이코노미",
-      "region": "전국",
-      "category": "농업e지",
-      "published_at": "2026-12-08",
-      "startDate": "2026-12-08",
-      "endDate": "",
-      "deadline": "",
-      "method": "원문 확인 필요",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8yN0dxVUJKckRMX2dtMHdITk45bFgtRjd0TDF5dWFUd2hsZlFkZHFzLVRTeGphcmNJOEItemxrY0dLWGpMaVJ6QnJkMkJJeGo2aXlYR25xRUszRkNfOHNhYnJxaW81dE5ZVEpGRUpGSkNQdw?oc=5",
-      "summary": [
-        "농업e지 관련 정보가 감지되었습니다.",
-        "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
-        "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
-      ],
-      "collected_at": "2026-12-16T18:44:48+09:00"
-    },
-    {
       "id": "a5280d9ceb1a8b7e",
       "title": "강진군, 전 읍면 '농업e지' 원스톱 농정서비스 - 뉴스핌",
       "source": "뉴스핌",
@@ -342,7 +361,7 @@
         "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
         "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
       ],
-      "collected_at": "2026-12-16T18:44:48+09:00"
+      "collected_at": "2026-12-17T00:44:53+09:00"
     },
     {
       "id": "453c6e59f5e63992",
@@ -356,6 +375,25 @@
       "deadline": "",
       "method": "원문 확인 필요",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBZUi01SWUzLVlnOENjMFhweDQ2cUhpYWhDaWhtX05PNk9fUG53bjJNVnhRcUNSYklzQ2RQNmFtWFFGbm05UkVnY25TdjlxU3hFenh4WXN5UTBZZTVGX05zMEp3LWc1SEdDb01yN043azU?oc=5",
+      "summary": [
+        "농업e지 관련 정보가 감지되었습니다.",
+        "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
+        "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
+      ],
+      "collected_at": "2026-12-17T00:44:53+09:00"
+    },
+    {
+      "id": "80797f17770ed3e4",
+      "title": "강진군, 전 읍면에 농업e지 키오스크 설치…원스톱 농정서비스 제공 - 웹이코노미",
+      "source": "웹이코노미",
+      "region": "전국",
+      "category": "농업e지",
+      "published_at": "2026-12-08",
+      "startDate": "2026-12-08",
+      "endDate": "",
+      "deadline": "",
+      "method": "원문 확인 필요",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8yN0dxVUJKckRMX2dtMHdITk45bFgtRjd0TDF5dWFUd2hsZlFkZHFzLVRTeGphcmNJOEItemxrY0dLWGpMaVJ6QnJkMkJJeGo2aXlYR25xRUszRkNfOHNhYnJxaW81dE5ZVEpGRUpGSkNQdw?oc=5",
       "summary": [
         "농업e지 관련 정보가 감지되었습니다.",
         "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
@@ -513,7 +551,26 @@
         "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
         "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
       ],
-      "collected_at": "2026-12-16T18:44:48+09:00"
+      "collected_at": "2026-12-17T00:44:53+09:00"
+    },
+    {
+      "id": "7c48fcd9552e35f8",
+      "title": "농업 행정, 농업e지 대리인 등록 한 번이면 끝! - 전체 | 카드/한컷 | 멀티미디어 - 정책브리핑",
+      "source": "정책브리핑",
+      "region": "전국",
+      "category": "농업e지",
+      "published_at": "2026-12-07",
+      "startDate": "2026-12-07",
+      "endDate": "",
+      "deadline": "",
+      "method": "원문 확인 필요",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9wVjAxb2tmVDVJakpoUjBHd2dRUjJhSzRZTVkwaFNmaW9yUW5KcjJTVGhiYVdEODd1eTZnZXduOTdEUjZmdjY3WldTSWlnU2VnejF6RjB1VFJvRWJPYmVJY2J4R3ZBN1NVQjlEUi13?oc=5",
+      "summary": [
+        "농업e지 관련 정보가 감지되었습니다.",
+        "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
+        "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
+      ],
+      "collected_at": "2026-12-17T00:44:53+09:00"
     },
     {
       "id": "1a8c3189b0495569",
@@ -589,7 +646,7 @@
         "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
         "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
       ],
-      "collected_at": "2026-12-16T18:44:48+09:00"
+      "collected_at": "2026-12-17T00:44:53+09:00"
     },
     {
       "id": "d4a7d0c2e7fc9255",
@@ -608,7 +665,7 @@
         "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
         "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
       ],
-      "collected_at": "2026-12-16T18:44:48+09:00"
+      "collected_at": "2026-12-17T00:44:53+09:00"
     },
     {
       "id": "1dc7bd78ba5b6a11",
@@ -722,7 +779,7 @@
         "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
         "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
       ],
-      "collected_at": "2026-12-05T22:58:09+09:00"
+      "collected_at": "2026-12-17T00:44:52+09:00"
     },
     {
       "id": "041f07e34d376a6c",
@@ -760,7 +817,7 @@
         "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
         "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
       ],
-      "collected_at": "2026-12-16T18:44:48+09:00"
+      "collected_at": "2026-12-17T00:44:53+09:00"
     },
     {
       "id": "3ac7e8dc72caf828",
@@ -779,7 +836,7 @@
         "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
         "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
       ],
-      "collected_at": "2026-12-16T18:44:48+09:00"
+      "collected_at": "2026-12-17T00:44:52+09:00"
     },
     {
       "id": "16ef586c5683c036",
@@ -798,7 +855,7 @@
         "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
         "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
       ],
-      "collected_at": "2026-12-16T18:44:48+09:00"
+      "collected_at": "2026-12-17T00:44:52+09:00"
     },
     {
       "id": "570f213a2202f30c",
@@ -820,25 +877,6 @@
       "collected_at": "2026-12-05T22:58:10+09:00"
     },
     {
-      "id": "aa58e2c8093b5c2a",
-      "title": "군산시, 농업e지 키오스크 6대 설치… 농업인 행정서비스 편의 높인다 - https://www.kgdm.kr/",
-      "source": "https://www.kgdm.kr/",
-      "region": "전국",
-      "category": "농업e지",
-      "published_at": "2026-11-23",
-      "startDate": "2026-11-23",
-      "endDate": "",
-      "deadline": "",
-      "method": "원문 확인 필요",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB6SWtyY2ZzVUp3a1VfRl82bWFyTG9lUVhkNFNGR1pGVmg1MWtKa1hhMHJ4LVROckJtUi0tdGxVUGptRF9rRXA0VW0zTndoWjAzcFI2QUdhUzQ3RnlweHR4dDRpaGI4QQ?oc=5",
-      "summary": [
-        "농업e지 관련 정보가 감지되었습니다.",
-        "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
-        "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
-      ],
-      "collected_at": "2026-12-16T18:44:48+09:00"
-    },
-    {
       "id": "1d551980d2e9897e",
       "title": "신젠타코리아, 작물보호제 안전사용 습관 확산 캠페인 성료 - 농수축산신문",
       "source": "농수축산신문",
@@ -852,6 +890,25 @@
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBlZ1ZScDNsMDlUTGRuTXdIR2k5UE1QeDFWNHNZMjhNSW9JZkpBbnNMN1dDRC00TG1Ya0I4eFBwTFhIWG9LMGltQ2RqZEktWnZNQXdVTXF3aGhGUzNSX0syMVdoUmNjM3FSTURRTg?oc=5",
       "summary": [
         "농약 관련 정보가 감지되었습니다.",
+        "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
+        "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
+      ],
+      "collected_at": "2026-12-17T00:44:52+09:00"
+    },
+    {
+      "id": "aa58e2c8093b5c2a",
+      "title": "군산시, 농업e지 키오스크 6대 설치… 농업인 행정서비스 편의 높인다 - https://www.kgdm.kr/",
+      "source": "https://www.kgdm.kr/",
+      "region": "전국",
+      "category": "농업e지",
+      "published_at": "2026-11-23",
+      "startDate": "2026-11-23",
+      "endDate": "",
+      "deadline": "",
+      "method": "원문 확인 필요",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB6SWtyY2ZzVUp3a1VfRl82bWFyTG9lUVhkNFNGR1pGVmg1MWtKa1hhMHJ4LVROckJtUi0tdGxVUGptRF9rRXA0VW0zTndoWjAzcFI2QUdhUzQ3RnlweHR4dDRpaGI4QQ?oc=5",
+      "summary": [
+        "농업e지 관련 정보가 감지되었습니다.",
         "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
         "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
       ],
@@ -988,7 +1045,7 @@
         "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
         "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
       ],
-      "collected_at": "2026-12-16T18:44:48+09:00"
+      "collected_at": "2026-12-17T00:44:52+09:00"
     },
     {
       "id": "dbf1b51bba5e76dd",
@@ -1026,7 +1083,7 @@
         "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
         "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
       ],
-      "collected_at": "2026-12-16T18:44:48+09:00"
+      "collected_at": "2026-12-17T00:44:52+09:00"
     },
     {
       "id": "9b6dbe1410d1c9dd",
@@ -1045,7 +1102,7 @@
         "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
         "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
       ],
-      "collected_at": "2026-12-16T18:44:48+09:00"
+      "collected_at": "2026-12-17T00:44:52+09:00"
     },
     {
       "id": "9d91bc159f898170",
@@ -1083,7 +1140,7 @@
         "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
         "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
       ],
-      "collected_at": "2026-12-16T18:44:48+09:00"
+      "collected_at": "2026-12-17T00:44:52+09:00"
     },
     {
       "id": "a14f0e1e31c1e67f",
@@ -1425,7 +1482,7 @@
         "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
         "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
       ],
-      "collected_at": "2026-12-16T18:44:47+09:00"
+      "collected_at": "2026-12-17T00:44:52+09:00"
     },
     {
       "id": "c44b76b6d3b4a572",
@@ -1463,7 +1520,7 @@
         "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
         "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
       ],
-      "collected_at": "2026-12-16T18:44:48+09:00"
+      "collected_at": "2026-12-17T00:44:53+09:00"
     },
     {
       "id": "5d2474d54bc5c262",
@@ -1710,7 +1767,7 @@
         "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
         "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
       ],
-      "collected_at": "2026-12-16T18:44:49+09:00"
+      "collected_at": "2026-12-17T00:44:54+09:00"
     },
     {
       "id": "a0081165c85e5a8e",
@@ -1805,7 +1862,7 @@
         "지역과 품목 관련성이 있는지 확인이 필요합니다.",
         "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
       ],
-      "collected_at": "2026-12-16T18:44:48+09:00"
+      "collected_at": "2026-12-17T00:44:52+09:00"
     },
     {
       "id": "7afbb4026cf72a9b",
@@ -1843,7 +1900,7 @@
         "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
         "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
       ],
-      "collected_at": "2026-12-16T18:44:48+09:00"
+      "collected_at": "2026-12-17T00:44:53+09:00"
     },
     {
       "id": "3b39b8c1903315fa",
@@ -1995,7 +2052,7 @@
         "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
         "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
       ],
-      "collected_at": "2026-12-16T18:44:47+09:00"
+      "collected_at": "2026-12-17T00:44:52+09:00"
     },
     {
       "id": "ad6ddb19856dbb70",
@@ -2204,7 +2261,7 @@
         "지역과 품목 관련성이 있는지 확인이 필요합니다.",
         "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
       ],
-      "collected_at": "2026-12-16T18:44:48+09:00"
+      "collected_at": "2026-12-17T00:44:52+09:00"
     },
     {
       "id": "756f02b8a70a0ef1",
@@ -2546,7 +2603,7 @@
         "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
         "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
       ],
-      "collected_at": "2026-12-16T18:44:48+09:00"
+      "collected_at": "2026-12-17T00:44:52+09:00"
     },
     {
       "id": "a059a149b3cea3ea",
@@ -2622,7 +2679,7 @@
         "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
         "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
       ],
-      "collected_at": "2026-12-16T18:44:48+09:00"
+      "collected_at": "2026-12-17T00:44:52+09:00"
     },
     {
       "id": "8c1a5759c9a4fe01",
@@ -2812,7 +2869,7 @@
         "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
         "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
       ],
-      "collected_at": "2026-12-16T18:44:48+09:00"
+      "collected_at": "2026-12-17T00:44:52+09:00"
     },
     {
       "id": "384885bd57e824f9",
@@ -2831,7 +2888,7 @@
         "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
         "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
       ],
-      "collected_at": "2026-12-16T18:44:48+09:00"
+      "collected_at": "2026-12-17T00:44:52+09:00"
     },
     {
       "id": "fe32c2c630c56d95",
@@ -2888,7 +2945,7 @@
         "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
         "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
       ],
-      "collected_at": "2026-12-16T18:44:48+09:00"
+      "collected_at": "2026-12-17T00:44:52+09:00"
     },
     {
       "id": "4380b088cd61f29e",
@@ -3230,7 +3287,7 @@
         "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
         "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
       ],
-      "collected_at": "2026-12-16T18:44:48+09:00"
+      "collected_at": "2026-12-17T00:44:52+09:00"
     },
     {
       "id": "e468ca83cd25af81",
@@ -3268,7 +3325,7 @@
         "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
         "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
       ],
-      "collected_at": "2026-12-16T18:44:48+09:00"
+      "collected_at": "2026-12-17T00:44:53+09:00"
     },
     {
       "id": "eab5ed20fdeca900",
@@ -3420,7 +3477,7 @@
         "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
         "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
       ],
-      "collected_at": "2026-12-16T18:44:48+09:00"
+      "collected_at": "2026-12-17T00:44:52+09:00"
     },
     {
       "id": "203bbcc4bfd0ba93",
@@ -3648,7 +3705,7 @@
         "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
         "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
       ],
-      "collected_at": "2026-12-16T18:44:48+09:00"
+      "collected_at": "2026-12-17T00:44:52+09:00"
     },
     {
       "id": "d82b03910dc77976",
@@ -3667,7 +3724,7 @@
         "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
         "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
       ],
-      "collected_at": "2026-12-16T18:44:48+09:00"
+      "collected_at": "2026-12-17T00:44:52+09:00"
     },
     {
       "id": "67b117d6c4518ee2",
@@ -3686,7 +3743,7 @@
         "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
         "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
       ],
-      "collected_at": "2026-12-16T18:44:48+09:00"
+      "collected_at": "2026-12-17T00:44:52+09:00"
     },
     {
       "id": "8c6817b5ff504d9e",
@@ -3744,63 +3801,6 @@
         "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
       ],
       "collected_at": "2026-10-06T11:09:32+09:00"
-    },
-    {
-      "id": "abccec7fbe43162c",
-      "title": "(사)한국작물보호협회, ‘2026 작물보호제 지침서’ 1만부 발간 - palnews.co.kr",
-      "source": "palnews.co.kr",
-      "region": "전국",
-      "category": "농약",
-      "published_at": "2026-07-01",
-      "startDate": "2026-07-01",
-      "endDate": "",
-      "deadline": "",
-      "method": "원문 확인 필요",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1SbkpmSEdCT2JyZU1HQzJjX1JEOHVCWjNGU2VSd2Eyck5qV0I4a0hNbGhTem9qZk9JaVl4TEd1Y3I5Zk44MjdHY1FMV3BVOWM3RlBKekhVWk9nZnpIZnk4WWZHUnpkSkE1QjA3ZQ?oc=5",
-      "summary": [
-        "농약 관련 정보가 감지되었습니다.",
-        "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
-        "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
-      ],
-      "collected_at": "2026-10-04T19:51:16+09:00"
-    },
-    {
-      "id": "a2f393912e294ea3",
-      "title": "작물보호협회, ‘작물보호제지침서’ 발간 눈길 - 한국농촌경제신문",
-      "source": "한국농촌경제신문",
-      "region": "전국",
-      "category": "농약",
-      "published_at": "2026-07-01",
-      "startDate": "2026-07-01",
-      "endDate": "",
-      "deadline": "",
-      "method": "원문 확인 필요",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0STlxTHhWSDRDZ1hzR05BX2VkRHVicWVnekZSMnVva25XVFRJZGUtLWdPVlBWOWUySE03TUl0d2xXaXhBc1dLQXhxV1YwVkdna1YxWEM0TXdvcUk?oc=5",
-      "summary": [
-        "농약 관련 정보가 감지되었습니다.",
-        "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
-        "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
-      ],
-      "collected_at": "2026-09-26T09:29:06+09:00"
-    },
-    {
-      "id": "ed2bd8b1cc42f045",
-      "title": "작물보호협회, ‘작물보호제지침서’ 발간 눈길 - kenews.co.kr",
-      "source": "kenews.co.kr",
-      "region": "전국",
-      "category": "농약",
-      "published_at": "2026-07-01",
-      "startDate": "2026-07-01",
-      "endDate": "",
-      "deadline": "",
-      "method": "원문 확인 필요",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0STlxTHhWSDRDZ1hzR05BX2VkRHVicWVnekZSMnVva25XVFRJZGUtLWdPVlBWOWUySE03TUl0d2xXaXhBc1dLQXhxV1YwVkdna1YxWEM0TXdvcUk?oc=5",
-      "summary": [
-        "농약 관련 정보가 감지되었습니다.",
-        "신청기간, 대상자, 신청처가 있는지 확인이 필요합니다.",
-        "원문 링크에서 신청기간, 대상지역, 신청방법을 재확인하세요."
-      ],
-      "collected_at": "2026-09-23T18:41:27+09:00"
     }
   ]
 }
